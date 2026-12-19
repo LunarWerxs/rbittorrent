@@ -6,7 +6,7 @@
 
 ### BitTorrent and Usenet in one fast Rust app.
 
-Manage downloads on Windows, Linux, and macOS — or open the web interface on your phone to check progress, pause a transfer, or add a download.
+Manage downloads on Windows, Linux, and macOS, or open the web interface on your phone to check progress, pause a transfer, or add a download.
 
 [![Latest release](https://img.shields.io/github/v/release/LunarWerxs/rbittorrent?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases)
 [![Downloads](https://img.shields.io/github/downloads/LunarWerxs/rbittorrent/total?color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases)
@@ -32,7 +32,7 @@ Manage downloads on Windows, Linux, and macOS — or open the web interface on y
 
 ## Why rbittorrent
 
-- **One engine for BitTorrent and Usenet.** Built on our own Rust BitTorrent engine (`rlibtorrent`) and Usenet library (`rlibusenet`) — handle `.torrent`, magnets, and `.nzb` files in one app.
+- **One engine for BitTorrent and Usenet.** Built on our own Rust BitTorrent engine (`rlibtorrent`) and Usenet library (`rlibusenet`): handle `.torrent`, magnets, and `.nzb` files in one app.
 - **Built for huge libraries.** Holds 10,000+ torrents with minimal memory, instant API startup, and single-digit millisecond list queries (default catalog limit: `32,768`).
 - **Drop-in for Sonarr and Radarr.** Speaks the qBittorrent Web API and SABnzbd API so your existing automation connects cleanly.
 - **CLI and MCP server included.** Automate transfers from scripts or AI coding tools using the same daemon.
@@ -58,7 +58,7 @@ Manage downloads on Windows, Linux, and macOS — or open the web interface on y
 
 Full raw CSVs, rival versions, and test scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
 
-- **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures against qBittorrent, Transmission, Deluge, and rTorrent — zero errors or timeouts across all five clients.
+- **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures against qBittorrent, Transmission, Deluge, and rTorrent, with zero errors or timeouts across all five clients.
   - 10,000-torrent idle memory: **63.6 MiB** (vs 64.1 / 197.2 / 410.6 / 448.8 MiB)
   - 10,000-torrent list fetch: **3.1 ms** (vs 26.0 / 121.0 / 177.2 / 912.2 ms)
   - 512 MiB seeding goodput: **149.1 MB/s** (vs 31.8 / 85.7 / 88.3 / 103.7 MB/s)
@@ -85,12 +85,12 @@ Get-FileHash .\rbittorrent_0.1.0_x64-setup.exe -Algorithm SHA256
 
 Star this repository to bookmark it, or choose **Watch → Custom → Releases** to get notified when `v2.0.0` ships.
 
-When reporting a bug, include your OS, rbittorrent version, and reproduction steps — and remove private tracker URLs, passkeys, and API tokens from logs or screenshots.
+When reporting a bug, include your OS, rbittorrent version, and reproduction steps, and remove private tracker URLs, passkeys, and API tokens from logs or screenshots.
 
 This repository hosts official downloads, benchmarks, documentation, screenshots, and the public issue tracker. The application source code stays private.
 
 ## Licensing
 
-- **Free for personal and qualified non-profit non-commercial use** under the [rbittorrent Software License Agreement (Proprietary — All Rights Reserved)](LICENSE).
+- **Free for personal and qualified non-profit non-commercial use** under the [rbittorrent Software License Agreement (Proprietary, All Rights Reserved)](LICENSE).
 - **Commercial, business, and government use** requires a paid active-slot license from **LunarWerx LLC**: see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
 - Open-source components shipped in each build are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
