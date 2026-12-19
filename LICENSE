@@ -1,133 +1,86 @@
-# PolyForm Noncommercial License 1.0.0
+# rbittorrent Software License Agreement (Proprietary — All Rights Reserved)
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+**Required Notice:** Copyright © 2026 LunarWerx LLC. All Rights Reserved.
 
-## Acceptance
+---
 
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
+## Plain-English Summary
 
-## Copyright License
+*(This summary is for convenience only. The Binding Terms below govern.)*
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
+- **Free for personal and qualified non-profit non-commercial use:** You may download, install, and run `rbittorrent` (including `rbittorrentd`, `rbittorrent-cli`, `rbittorrent-mcp`, and `rbittorrent-desktop`) at home for personal, hobby, study, or private entertainment purposes, or inside a qualified non-profit organization (a registered charity, accredited school or educational institution, or non-profit public research body) for non-commercial purposes, free of charge.
+- **Commercial, business, and government use requires a paid license:** Any use by a business, for-profit organization, freelancer doing paid work, seedbox or managed-download provider, hardware/NAS/appliance vendor, or government office or agency requires a paid commercial license from **LunarWerx LLC** (see [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md), <https://rbt.lunarwerx.com/business>, and <https://rbt.lunarwerx.com/checkout>).
+- **Active-slot pricing & no transfer blocking:** Commercial licenses are priced by simultaneous active slots (distinct authenticated users active in the last 24 hours; minimum 1 slot per licensed daemon) with a 14-day grace window if you exceed your count. Going over your count never stops a download, seed, add, or API call. Free installations never phone home to the license server.
+- **Proprietary — All Rights Reserved:** `rbittorrent` is proprietary software, not open source or source-available. You may not redistribute, resell, sublicense, modify, reverse engineer, bypass license checks, host as a commercial service without a commercial license, or remove notices.
 
-## Distribution License
+---
 
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
+## Binding Terms
 
-## Notices
+### 1. Definitions
 
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
+- **"Licensor"** means **LunarWerx LLC**, a Missouri limited liability company.
+- **"Software"** means the `rbittorrent` product family (`rbittorrentd`, `rbittorrent-cli`, `rbittorrent-mcp`, `rbittorrent-desktop`, and the bundled web UI), including source code, object code, installers, binaries, documentation, and updates provided by Licensor under this Agreement, excluding third-party components listed in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+- **"You"** (or **"Licensee"**) means the individual or legal entity downloading, installing, running, or otherwise using the Software.
+- **"Personal Non-Commercial Use"** means use by an individual solely for personal, household, hobby, private study, or private entertainment purposes, with no direct or indirect commercial advantage, revenue generation, or paid work.
+- **"Qualified Non-Profit Organization"** means a duly registered non-profit charity, accredited school or educational institution, or non-profit public research institution operating strictly for non-commercial public, charitable, or educational purposes. For clarity, for-profit entities, sole proprietors or freelancers performing paid work, commercial enterprises, and government offices or agencies are **not** Qualified Non-Profit Organizations.
+- **"Commercial Use"** means any use other than Personal Non-Commercial Use or non-commercial internal use by a Qualified Non-Profit Organization, including without limitation: (a) use by any business, company, partnership, or for-profit organization (including internal staff use); (b) use by any freelancer or contractor in connection with paid work; (c) use by any government office, agency, or public-sector authority; (d) operating a seedbox, hosting service, or managed-download service for paying customers; or (e) bundling, embedding, or shipping the Software in any commercial hardware, NAS, or appliance product.
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+### 2. Grant of License
 
-## Changes and New Works License
+Subject to Your strict compliance with all terms and conditions of this Agreement:
 
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
+1. **Free Tier (Personal & Qualified Non-Profit Non-Commercial Use).** Licensor grants You a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and run the Software solely for Personal Non-Commercial Use or, if You are a Qualified Non-Profit Organization, solely for internal non-commercial charitable, educational, or public research purposes.
+2. **Commercial / Business / Government License.** Any Commercial Use requires a paid commercial license from Licensor (see [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md), <https://rbt.lunarwerx.com/business>, and <https://rbt.lunarwerx.com/checkout>). Commercial licenses are priced by active slots (distinct authenticated users active within a rolling 24-hour window across instances sharing a license ID, with an idle licensed daemon counting as one slot). When a commercial license ID is configured, the Software periodically reports only the license ID, instance ID, active-slot count, and product version to `licence.lunarwerx.com` (never torrent names, files, hashes, or customer data). No license is granted for Commercial Use under the free tier.
 
-## Patent License
+### 3. Restrictions
 
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
+Except as expressly authorized in writing by Licensor in a separate commercial license agreement, You shall **not**:
 
-## Noncommercial Purposes
+1. Copy, reproduce, distribute, publish, sell, resell, rent, lease, lend, sublicense, or otherwise transfer the Software (in source or binary form) to any third party;
+2. Host, operate, or make the Software available as a hosted service, Software-as-a-Service (SaaS), seedbox, managed-download service, or time-sharing bureau for third parties without an active commercial license covering such deployment;
+3. Modify, adapt, translate, or create derivative works based on the Software, except to the extent strictly necessary for Your own permitted Personal Non-Commercial Use or permitted internal Qualified Non-Profit non-commercial use without redistribution;
+4. Decompile, disassemble, or otherwise reverse engineer any compiled form of the Software, except to the limited extent expressly permitted by mandatory applicable law notwithstanding contractual prohibition;
+5. Bypass, disable, tamper with, spoof, or circumvent any license key, active-slot counter, entitlement check, or technical limitation in the Software; or
+6. Remove, alter, obscure, or omit any copyright notice, trademark, proprietary legend, [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md), or the **Required Notice** line from any copy or portion of the Software.
 
-Any noncommercial purpose is a permitted purpose.
+### 4. Updates & Version Retirement
 
-## Personal Uses
+Licensor may from time to time release updates, patches, or new versions of the Software, or retire, deprecate, or discontinue support for earlier versions, at its sole discretion. Nothing in this Agreement obligates Licensor to provide updates, maintenance, technical support, or continued availability of any version.
 
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
+### 5. Ownership (All Rights Reserved)
 
-## Noncommercial Organizations
+The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights worldwide. All rights not expressly granted to You in this Agreement are reserved by LunarWerx LLC.
 
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
+### 6. Third-Party Components
 
-## Fair Use
+The Software incorporates or links third-party components governed by their own respective licenses, as documented in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md). Nothing in this Agreement limits Your rights or obligations under those third-party licenses solely with respect to those unmodified third-party components.
 
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
+### 7. Termination
 
-## No Other Rights
+This Agreement is effective until terminated. Your rights under this Agreement terminate automatically and immediately without notice if You fail to comply with any term or condition of this Agreement or use the Software outside the scope of Your granted license. Upon termination, You must immediately cease all use of the Software and destroy all copies in Your possession or control. Sections 1, 3, 5, 6, 7, 8, 9, 10, and 11 survive termination.
 
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
+### 8. Disclaimer of Warranty
 
-## Patent Defense
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, QUIET ENJOYMENT, AND NON-INFRINGEMENT.
 
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
+### 9. Limitation of Liability
 
-## Violations
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY OF LIABILITY. IN NO EVENT SHALL LICENSOR'S AGGREGATE LIABILITY UNDER THIS AGREEMENT EXCEED THE AMOUNT YOU ACTUALLY PAID LICENSOR FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM (OR TEN U.S. DOLLARS ($10.00) IF YOU USED THE SOFTWARE FREE OF CHARGE).
 
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
+### 10. Governing Law
 
-## No Liability
+This Agreement is governed by and construed in accordance with the laws of the State of Missouri, United States of America, without regard to its conflict-of-laws principles. Any dispute arising out of or relating to this Agreement shall be brought exclusively in the state or federal courts located in the State of Missouri, and You consent to personal jurisdiction and venue in those courts.
 
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
+### 11. Contact & Commercial Licensing
 
-## Definitions
+For commercial, business, seedbox, OEM, or government licensing:
 
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
+- Business licensing: <https://rbt.lunarwerx.com/business>
+- Checkout: <https://rbt.lunarwerx.com/checkout>
+- Contact: <https://lunarwerx.com/#contact>
+- Email: `contact@lunarwerx.com`
 
-**You** refers to the individual or entity agreeing to these
-terms.
+---
 
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
-
-Required Notice: Copyright LunarWerx LLC
+Required Notice: Copyright © 2026 LunarWerx LLC. All Rights Reserved.

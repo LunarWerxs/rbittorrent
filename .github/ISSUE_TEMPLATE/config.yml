@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website & Benchmarks
+    url: https://rbt.lunarwerx.com/#race
+    about: Full benchmark results, test methodology, and interactive browser demo.
+  - name: Commercial Licensing
+    url: https://rbt.lunarwerx.com/business
+    about: Pricing and licensing details for businesses, seedboxes, and government offices.
+  - name: Discord Community
+    url: https://discord.gg/PsWpeNUzhk
+    about: Questions, troubleshooting, and release announcements.

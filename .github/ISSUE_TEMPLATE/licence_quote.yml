@@ -1,0 +1,27 @@
+name: Commercial License Quote
+description: Request a commercial license quote for business, seedbox, or government use
+title: "[License]: "
+labels: ["licensing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        rbittorrent is free for personal and qualified non-profit use. For commercial pricing or self-serve checkout, visit **[rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business)** or use this form for a custom quote.
+  - type: input
+    id: org
+    attributes:
+      label: Organization Name
+    validations:
+      required: true
+  - type: input
+    id: slots
+    attributes:
+      label: Estimated Active Slots / Daemons
+      placeholder: e.g. 5 active users across 1 server
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Details
+      description: Share deployment type (desktop, self-hosted server, managed/seedbox, appliance) and any timeline notes.

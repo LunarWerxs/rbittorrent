@@ -1,0 +1,26 @@
+name: Feature Request
+description: Suggest a feature or improvement for rbittorrent
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like rbittorrent to do?
+      description: Describe the feature and the problem it solves for you.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - BitTorrent engine / transfers
+        - Usenet / NZB
+        - Web UI / Mobile
+        - Desktop app (Windows / macOS / Linux)
+        - Sonarr / Radarr / Web API
+        - CLI / MCP server
+        - Other
+    validations:
+      required: true
