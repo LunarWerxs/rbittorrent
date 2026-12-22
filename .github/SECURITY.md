@@ -2,10 +2,8 @@
 
 ## Supported Versions
 
-| Version | Supported |
-| ------- | --------- |
-| `0.1.0` (current public release) | Security fixes in upcoming `2.0.0` |
-| `2.0.0` (pre-release) | Active |
+The **latest release** on the [Releases page](https://github.com/LunarWerxs/rbittorrent/releases) is the supported
+version. Please update and confirm the issue still happens before you report it.
 
 ## Reporting a Vulnerability
 
