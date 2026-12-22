@@ -78,12 +78,12 @@ Download the latest installer or server package from the **[Releases page](https
 To verify a Windows installer checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\rbittorrent_0.1.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\rbittorrent_2.1.0_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Feedback and Storefront Notes
 
-Star this repository to bookmark it, or choose **Watch → Custom → Releases** to get notified when `v2.0.0` ships.
+Star this repository to bookmark it, or choose **Watch → Custom → Releases** to get notified of new releases.
 
 When reporting a bug, include your OS, rbittorrent version, and reproduction steps, and remove private tracker URLs, passkeys, and API tokens from logs or screenshots.
 
@@ -92,5 +92,5 @@ This repository hosts official downloads, benchmarks, documentation, screenshots
 ## Licensing
 
 - **Free for personal and qualified non-profit non-commercial use** under the [rbittorrent Software License Agreement (Proprietary, All Rights Reserved)](LICENSE).
-- **Commercial, business, and government use** requires a paid active-slot license from **LunarWerx LLC**: see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
+- **Commercial, business, and government use** requires a paid license from **LunarWerx LLC**, sold per installation however many people use it: see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and [rbt.lunarwerx.com/checkout](https://rbt.lunarwerx.com/checkout).
 - Open-source components shipped in each build are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

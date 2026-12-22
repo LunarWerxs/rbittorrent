@@ -4,7 +4,17 @@ What changed for people who use rbittorrent, release by release. How it was buil
 
 ## [Unreleased]
 
-## [2.0.0] - Unreleased
+## [2.1.0] - 2026-12-21
+
+- **Genie everywhere:** every window grows out of what you clicked and goes back into it. In the Windows app, Options and the other tools open inside the app again; the button in their title bar moves them to a window of their own.
+- **Clearer screens:** reworked workflows, new releases, cross-seed and Options pages, one "are you sure" before anything is removed, and one set of animations throughout.
+- **Licence keys:** paste the key from your purchase email and the paid features unlock at once. Anything that needs a paid plan says so before you fill it in, and what stops when a plan ends says it is paused.
+- **Remote access tunnel:** a tunnel's name belongs to the computer that first used it, and the page shows whether it is connected and why not.
+- **AI tools (MCP):** 11 more tools, for single torrents, the queue and Usenet, with clearer errors.
+- **Security:** an access token can no longer do more than the permissions it was given, and read-only users no longer see private keys in RSS feed addresses.
+- **Fixes:** a damaged .torrent file is reported as damaged.
+
+## [2.0.0] - 2026-12-20
 
 Major performance, UI, and reliability release built on the unified `rlibtorrent` engine (`03b980f0`):
 

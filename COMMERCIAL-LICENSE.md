@@ -35,7 +35,9 @@ You **do** need a paid commercial licence for any commercial, business, for-prof
 
 ## What the commercial licence is priced by
 
-**Active slots, never registered users.** An active slot is a distinct authenticated user that has made an authenticated request in the last 24 hours, counted across every daemon reporting under one licence id; a daemon with no such user counts as one slot itself. A business running three daemons for twelve people who all used them today holds twelve slots. An idle daemon holds one. Tiers are bands of active slots, not head counts, so a seat that nobody used costs nothing.
+**In the shop: per installation.** The commercial plan at <https://rbt.lunarwerx.com/checkout> covers one installation of rbittorrent, however many people use it. Buy one for each installation. The key from the purchase email goes in Options, Licence; the app sends it to the shop once, then checks about once a day that the subscription is still running.
+
+**A licence id agreed with us directly: active slots, never registered users.** Everything below is about those ids, not about shop keys. An active slot is a distinct authenticated user that has made an authenticated request in the last 24 hours, counted across every daemon reporting under one licence id; a daemon with no such user counts as one slot itself. A business running three daemons for twelve people who all used them today holds twelve slots. An idle daemon holds one. Tiers are bands of active slots, not head counts, so a seat that nobody used costs nothing.
 
 Going over the limit never stops a download, a seed, an add, or an API call. The software says you are over, gives a grace period (14 days by default), and asks you to upgrade. The periodic ping (only sent when a commercial licence id is configured; a free installation sends nothing) sends the licence id, the instance id, the active-slot count, and the version over HTTPS to `licence.lunarwerx.com` — never a torrent name, a file, a hash, or a customer identity.
 

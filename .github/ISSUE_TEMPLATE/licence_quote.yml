@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        rbittorrent is free for personal and qualified non-profit use. For commercial pricing or self-serve checkout, visit **[rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business)** or use this form for a custom quote.
+        rbittorrent is free for personal and qualified non-profit use. Any commercial, business or government use needs a commercial license. It is sold per installation at **[rbt.lunarwerx.com/checkout](https://rbt.lunarwerx.com/checkout)**, and most businesses can buy it there. Use this form for anything else, such as many installations, an invoice, or building it into a product you sell.
   - type: input
     id: org
     attributes:
@@ -14,10 +14,10 @@ body:
     validations:
       required: true
   - type: input
-    id: slots
+    id: installations
     attributes:
-      label: Estimated Active Slots / Daemons
-      placeholder: e.g. 5 active users across 1 server
+      label: How many installations would this cover?
+      placeholder: e.g. 3
     validations:
       required: true
   - type: textarea
