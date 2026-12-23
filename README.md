@@ -1,43 +1,40 @@
-<div align="center">
-
-<img src="assets/icon.png" alt="rbittorrent" width="96" />
+<a href="https://rbt.lunarwerx.com/"><img src="assets/readme.webp" alt="rbittorrent: your torrent client on Windows, Mac and Linux, with its transfer list" width="100%"></a>
 
 # rbittorrent
 
-### BitTorrent and Usenet in one fast Rust app.
+A BitTorrent client for Windows, macOS and Linux, with Usenet built in. Run it on your desktop, or on a server and open it from any browser or your phone.
 
-Manage downloads on Windows, Linux, and macOS, or open the web interface on your phone to check progress, pause a transfer, or add a download.
+**[Download](https://github.com/LunarWerxs/rbittorrent/releases/latest)** · [Website](https://rbt.lunarwerx.com/) · [Try the demo](https://rbt.lunarwerx.com/demo/) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/LunarWerxs/rbittorrent/issues)
 
-[![Latest release](https://img.shields.io/github/v/release/LunarWerxs/rbittorrent?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases)
-[![Downloads](https://img.shields.io/github/downloads/LunarWerxs/rbittorrent/total?color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases)
-[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6)](#-download-and-verify)
-[![Built with Rust](https://img.shields.io/badge/Rust-DEA584?logo=rust&logoColor=222)](https://rbt.lunarwerx.com/method)
-[![Signed](https://img.shields.io/badge/signed-LUNARWERX_LLC-3ddc84)](#-download-and-verify)
-[![License](https://img.shields.io/badge/license-Proprietary-blue)](#-licensing)
-[![Stars](https://img.shields.io/github/stars/LunarWerxs/rbittorrent?color=f6b02e)](https://github.com/LunarWerxs/rbittorrent/stargazers)
-[![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+[![Release](https://img.shields.io/github/v/release/LunarWerxs/rbittorrent?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases) [![Downloads](https://img.shields.io/github/downloads/LunarWerxs/rbittorrent/total?color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/rbittorrent?color=f6b02e)](https://github.com/LunarWerxs/rbittorrent/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
-[**Download**](https://github.com/LunarWerxs/rbittorrent/releases/latest)
-· [Website](https://rbt.lunarwerx.com/)
-· [Interactive demo](https://rbt.lunarwerx.com/demo/)
-· [Benchmarks](https://rbt.lunarwerx.com/#race)
-· [Changelog](CHANGELOG.md)
-· [Report a bug](https://github.com/LunarWerxs/rbittorrent/issues)
+## TL;DR
 
-**Free for personal and non-profit use** · [Commercial licensing](https://rbt.lunarwerx.com/business)
+- **A full torrent client.** Torrent files, magnets, trackers, peers, DHT, RSS, search and cross-seeding.
+- **Holds big libraries.** 10,000 torrents and more, and the list still opens in milliseconds.
+- **Works with Sonarr and Radarr.** It speaks the qBittorrent Web API and the SABnzbd API, so they connect the way they already do.
+- **Usenet in the same list.** Add an `.nzb` beside your torrents.
+- **Desktop or server.** A native app, or `rbittorrentd` on a server with the same web interface.
+- **Scripts and AI tools.** A command line and an MCP server are included.
+- **Private.** Usage counts are off unless you turn them on.
+- **Free for personal and non-profit use.** Businesses need a [licence](https://rbt.lunarwerx.com/business).
 
-<img src="assets/demo-list-dark.png" alt="rbittorrent transfer list and live details panel with simulated demo data" width="860" />
+<img src="assets/demo-list-dark.png" alt="The transfer list with progress, seeds, peers and speeds, and the details of the selected torrent" width="100%">
 
-</div>
+<sub>Example transfers. Yours starts empty.</sub>
 
-## Why rbittorrent
+## Download and Verify
 
-- **One engine for BitTorrent and Usenet.** Built on our own Rust BitTorrent engine (`rlibtorrent`) and Usenet library (`rlibusenet`): handle `.torrent`, magnets, and `.nzb` files in one app.
-- **Built for huge libraries.** Holds 10,000+ torrents with minimal memory, instant API startup, and single-digit millisecond list queries (default catalog limit: `32,768`).
-- **Drop-in for Sonarr and Radarr.** Speaks the qBittorrent Web API and SABnzbd API so your existing automation connects cleanly.
-- **CLI and MCP server included.** Automate transfers from scripts or AI coding tools using the same daemon.
-- **Desktop or headless server.** Run the native app on Windows, macOS (Apple Silicon & Intel), or Linux (`.deb`, `.rpm`, `.AppImage`), or deploy `rbittorrentd` on a server.
-- **Private by default.** Anonymous usage counts are **off by default** and free installations never phone home to the license server.
+Download the latest installer or server package from the **[Releases page](https://github.com/LunarWerxs/rbittorrent/releases/latest)**.
+
+- **Windows x64:** Every official executable and installer is Authenticode-signed by **LUNARWERX LLC**.
+- **Linux x64 / macOS:** Verify checksums against `SHA256SUMS` on the release page; updater payloads are signed with minisign key ID `96BFF1F79F525D77`.
+
+To verify a Windows installer checksum in PowerShell:
+
+```powershell
+Get-FileHash .\rbittorrent_2.1.0_x64-setup.exe -Algorithm SHA256
+```
 
 ## Screenshots
 
@@ -56,6 +53,9 @@ Manage downloads on Windows, Linux, and macOS, or open the web interface on your
 
 ## Verified Benchmarks
 
+<details>
+<summary>Speed and memory against qBittorrent, Transmission, Deluge and rTorrent</summary>
+
 Full raw CSVs, rival versions, and test scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
 
 - **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures against qBittorrent, Transmission, Deluge, and rTorrent, with zero errors or timeouts across all five clients.
@@ -68,18 +68,7 @@ Full raw CSVs, rival versions, and test scripts are published at **[rbt.lunarwer
   - Full restart with 10,000 torrents: **1.02 s** (vs 2.05 / 9.29 / 11.26 s)
 - **Windows paired comparisons:** **149 of 150** wins (**140 of 150** targets met), including **2.38×** qBittorrent's median download speed on public swarms.
 
-## Download and Verify
-
-Download the latest installer or server package from the **[Releases page](https://github.com/LunarWerxs/rbittorrent/releases/latest)**.
-
-- **Windows x64:** Every official executable and installer is Authenticode-signed by **LUNARWERX LLC**.
-- **Linux x64 / macOS:** Verify checksums against `SHA256SUMS` on the release page; updater payloads are signed with minisign key ID `96BFF1F79F525D77`.
-
-To verify a Windows installer checksum in PowerShell:
-
-```powershell
-Get-FileHash .\rbittorrent_2.1.0_x64-setup.exe -Algorithm SHA256
-```
+</details>
 
 ## Feedback and Storefront Notes
 
@@ -88,6 +77,27 @@ Star this repository to bookmark it, or choose **Watch → Custom → Releases**
 When reporting a bug, include your OS, rbittorrent version, and reproduction steps, and remove private tracker URLs, passkeys, and API tokens from logs or screenshots.
 
 This repository hosts official downloads, benchmarks, documentation, screenshots, and the public issue tracker. The application source code stays private.
+
+## What rbittorrent is
+
+<details>
+<summary>The longer description</summary>
+
+rbittorrent is a BitTorrent client and Usenet downloader written in Rust, and an alternative to qBittorrent, Transmission, Deluge and SABnzbd. It runs on Windows x64, macOS (Apple Silicon and Intel) and Linux (`.deb`, `.rpm` and `.AppImage`), or as the `rbittorrentd` server on a NAS, seedbox or home server. It is built on our own engines, [rlibtorrent](https://github.com/LunarWerxs/rlibtorrent) for BitTorrent and [rlibusenet](https://github.com/LunarWerxs/rlibusenet) for Usenet. It is made by [LunarWerx Studios](https://lunarwerx.com), an independent software studio.
+
+**Is it a streaming app?** No. It is a torrent client. It downloads and seeds torrents, and it downloads from Usenet.
+
+**Can it replace qBittorrent?** Yes for most people. It speaks the qBittorrent Web API, so Sonarr, Radarr and other tools that talk to qBittorrent can talk to it.
+
+**Can I use it from my phone?** Yes. The web interface fits a phone, so you can check progress, pause a transfer or add a download.
+
+**How many torrents can it hold?** More than 10,000. The default limit is 32,768.
+
+**Is it open source?** No. The source code is private. This repository has the downloads, the benchmarks, the documentation and the issue tracker.
+
+**What does it cost?** Nothing for personal and qualified non-profit use. Commercial, business and government use needs a paid licence.
+
+</details>
 
 ## Licensing
 
