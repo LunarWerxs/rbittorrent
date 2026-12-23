@@ -10,7 +10,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 
 <!-- rust:begin -->
 
-## Rust crates (629)
+## Rust crates (626)
 
 | Licence | Components |
 |---|---:|
@@ -36,7 +36,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 | `CDLA-Permissive-2.0` | 2 |
 | `ISC` | 3 |
 | `MIT` | 125 |
-| `MIT OR Apache-2.0` | 304 |
+| `MIT OR Apache-2.0` | 301 |
 | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | 2 |
 | `MIT OR Apache-2.0 OR Zlib` | 3 |
 | `MIT OR Zlib OR Apache-2.0` | 2 |
@@ -1642,6 +1642,12 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Licence: `MIT OR Apache-2.0`
 - Repository: <https://github.com/rust-lang/log>
 - Licence text: [LICENSE-APACHE](#text-769f80b5bcb4), [LICENSE-MIT](#text-14435fbcd271)
+
+### lw-perf 0.1.0
+
+- Licence: `MIT OR Apache-2.0`
+- Repository: <https://github.com/LunarWerxs/lw-perf>
+- Licence text: [LICENSE-APACHE](#text-9f488015bc43), [LICENSE-MIT](#text-a7e33aafc6a5)
 
 ### lzma-rust2 0.21.0
 
@@ -3387,12 +3393,6 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/microsoft/windows-rs>
 - Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
 
-### windows-link 0.100.0
-
-- Licence: `MIT OR Apache-2.0`
-- Repository: <https://github.com/microsoft/windows-rs>
-- Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
-
 ### windows-link 0.2.1
 
 - Licence: `MIT OR Apache-2.0`
@@ -3405,31 +3405,13 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/microsoft/windows-rs>
 - Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
 
-### windows-registry 0.100.0
-
-- Licence: `MIT OR Apache-2.0`
-- Repository: <https://github.com/microsoft/windows-rs>
-- Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
-
 ### windows-registry 0.6.1
 
 - Licence: `MIT OR Apache-2.0`
 - Repository: <https://github.com/microsoft/windows-rs>
 - Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
 
-### windows-result 0.100.0
-
-- Licence: `MIT OR Apache-2.0`
-- Repository: <https://github.com/microsoft/windows-rs>
-- Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
-
 ### windows-result 0.4.1
-
-- Licence: `MIT OR Apache-2.0`
-- Repository: <https://github.com/microsoft/windows-rs>
-- Licence text: [license-apache-2.0](#text-72de958052e4), [license-mit](#text-d9a1b1e30d63)
-
-### windows-strings 0.100.0
 
 - Licence: `MIT OR Apache-2.0`
 - Repository: <https://github.com/microsoft/windows-rs>
@@ -14981,6 +14963,56 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+````
+
+<a id="text-9f488015bc43"></a>
+### text-9f488015bc43
+
+````text
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+Copyright (c) 2026 LunarWerxs
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+````
+
+<a id="text-a7e33aafc6a5"></a>
+### text-a7e33aafc6a5
+
+````text
+MIT License
+
+Copyright (c) 2026 LunarWerxs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ````
 
 <a id="text-e2670eceabfb"></a>

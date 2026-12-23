@@ -4,6 +4,11 @@ What changed for people who use rbittorrent, release by release. How it was buil
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-22
+
+- **Usage counts, at most weekly:** if you said yes to sharing them, they now go out at most once a week — with an update check, or on the same schedule if update checks are off. The report also says the system's version, the processor type, whether a licence is set, whether the copy is new and which settings you changed (never their values). It is still off until you say yes.
+- **macOS:** the app is signed by LunarWerx LLC and notarized by Apple, so it opens without the detour through System Settings.
+
 ## [2.1.0] - 2026-12-21
 
 - **Genie everywhere:** every window grows out of what you clicked and goes back into it. In the Windows app, Options and the other tools open inside the app again; the button in their title bar moves them to a window of their own.

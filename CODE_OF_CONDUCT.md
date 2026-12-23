@@ -2,19 +2,9 @@
 
 Be decent to each other.
 
-
 - Critique the code, not the person.
-- No har
-assment, threats or slurs, here or anywhere e
-lse about this project.
+- No harassment, threats or slurs, here or anywhere else about this project.
 - Stay on topic.
 
-If 
-someone is making the project a worse place t
-o be, tell a maintainer in an issue or by men
-tioning
-@LunarWerxs. Maintainers may edit or 
-remove comments and block anyone who keeps it
- up.
-
-
+If someone is making the project a worse place to be, tell a maintainer in an issue or by mentioning
+@LunarWerxs. Maintainers may edit or remove comments and block anyone who keeps it up.
