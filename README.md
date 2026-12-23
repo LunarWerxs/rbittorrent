@@ -59,17 +59,19 @@ Get-FileHash .\rbittorrent_2.1.1_x64-setup.exe -Algorithm SHA256
 
 Full raw CSVs, rival versions, and test scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
 
-- **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures against qBittorrent, Transmission, Deluge, and rTorrent, with zero errors or timeouts across all five clients.
+- **Linux five-client campaign (Ubuntu 24.04):** Leads **15 of the 21** measures that compare fairly, against qBittorrent, Transmission, Deluge, and rTorrent, with zero errors or timeouts across all five clients.
   - 10,000-torrent idle memory: **63.6 MiB** (vs 64.1 / 197.2 / 410.6 / 448.8 MiB)
-  - 10,000-torrent list fetch: **3.1 ms** (vs 26.0 / 121.0 / 177.2 / 912.2 ms)
   - 512 MiB seeding goodput: **149.1 MB/s** (vs 31.8 / 85.7 / 88.3 / 103.7 MB/s)
-- **Windows 10,000-torrent campaign (Windows Server 2025):** Leads **9 of 12** measures against qBittorrent, Transmission, and Deluge.
-  - Idle memory: **74.9 MiB** (vs 186.8 / 428.7 / 470.6 MiB)
-  - List fetch: **2.7 ms** (vs 19.4 / 145.4 / 921.1 ms)
-  - Full restart with 10,000 torrents: **1.02 s** (vs 2.05 / 9.29 / 11.26 s)
-- **Windows paired comparisons:** **149 of 150** wins (**140 of 150** targets met), including **2.38×** qBittorrent's median download speed on public swarms.
+- **Windows paired comparisons:** **95 of 96** fair paired wins, including **2.38×** qBittorrent's median download speed on public swarms.
+- Some of our tests did not treat every client alike, so we leave those out here. [Which ones, and why](https://rbt.lunarwerx.com/method#unfair).
 
 </details>
+
+## Guides
+
+- **[Run it on a server or seedbox](docs/SERVER.md):** Linux, a NAS or a rented machine.
+- **[Connect Sonarr and Radarr](docs/SONARR_RADARR.md):** torrents and Usenet.
+- **[Compared with qBittorrent, Transmission, Deluge and SABnzbd](docs/COMPARISON.md)**
 
 ## Feedback and Storefront Notes
 
