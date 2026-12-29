@@ -4,7 +4,7 @@
 
 A BitTorrent client for Windows, macOS and Linux, with Usenet built in. Run it on your desktop, or on a server and open it from any browser or your phone.
 
-**[Download](https://github.com/LunarWerxs/rbittorrent/releases/latest)** · [Website](https://rbt.lunarwerx.com/) · [Try the demo](https://rbt.lunarwerx.com/demo/) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/LunarWerxs/rbittorrent/issues)
+**[Download](https://github.com/LunarWerxs/rbittorrent/releases/latest)** · [Website](https://rbt.lunarwerx.com/) · [Try the demo](https://rbt.lunarwerx.com/app/?sample) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/LunarWerxs/rbittorrent/issues)
 
 [![Release](https://img.shields.io/github/v/release/LunarWerxs/rbittorrent?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases) [![Downloads](https://img.shields.io/github/downloads/LunarWerxs/rbittorrent/total?color=2e7df6)](https://github.com/LunarWerxs/rbittorrent/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/rbittorrent?color=f6b02e)](https://github.com/LunarWerxs/rbittorrent/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
@@ -51,7 +51,7 @@ Get-FileHash .\rbittorrent_2.2.0_x64-setup.exe -Algorithm SHA256
   </tr>
 </table>
 
-<sub>Screenshots and the <a href="https://rbt.lunarwerx.com/demo/">interactive browser demo</a> use simulated transfers. Your installation starts with your own library.</sub>
+<sub>Screenshots and the <a href="https://rbt.lunarwerx.com/app/?sample">interactive browser demo</a> use simulated transfers. Your installation starts with your own library.</sub>
 
 ## Verified Benchmarks
 
