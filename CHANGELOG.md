@@ -4,6 +4,49 @@ What changed for people who use rbittorrent, release by release. How it was buil
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-29
+
+- **Uploading:** send your own releases to torrent and Usenet indexers from Options > Uploading. Start a site from a preset, let the info file (NFO), media details and torrent be made for you, and do a dry run first. A Usenet upload is posted to your own news servers, with repair files, and you keep the NZB. A workflow can upload by itself, and never sends the same release to a site twice.
+- **Upload sites as files:** every ready-made site and its newsgroups is a small file you can add, share and update without a new version. Options > Uploading > Site files, or drop them into `presets/upload-sites/`. Backups now carry these, your workflow presets and your tracker definitions.
+- **Content tab:** a tree of folders and files with the whole tab to itself. Double-click opens a file; priority, rename, delete and the folder are in the right-click menu instead of a row of buttons.
+- **Trackers tab:** one line per tracker, with the actions in the right-click menu and the full message when you point at it.
+- **Comments:** line breaks, bold and links in a torrent's comment are shown as such, not as code. "Created by" moved into the folded "Torrent file" part.
+- **Debrid:** "Refresh provider list" no longer ends in an error when there is no newer list.
+- **Speed insights:** Statistics shows how fast your downloads really were, where speed is lost (disk, connections, stalls, a closed port) and which setting to change.
+- **Uploading from the command line and AI tools:** `publish submit` follows an upload to its end and fails when a site refuses it. Sites, info file templates, media details and jobs can be managed there too. An option it does not know is refused, so a mistyped `--dry-run` never uploads.
+- **New versions install by themselves:** the Windows and Mac apps and the AppImage when you quit, a server run by systemd with a restart of its own. A `.deb`, a `.rpm` or a server started by hand still tells you, and so does every copy where you chose that. Options > Updates changes it.
+- **Panels slide:** the filter panel, the toolbar's buttons, the menu bar and the status bar slide in and out instead of blinking, and the list takes the room as they go. Options > Behavior > Animations still turns it off.
+- **Right-click the top of the window** to show or hide the menu bar, the toolbar and the status bar, so a hidden menu bar comes back without a key to remember.
+- **Deleting files:** delete with files also takes files you renamed or moved, or says why it does not. It never takes a file it does not know or one another torrent uses. A delete stopped by a file in use can be tried again, also after a restart. Deleting one file works after the torrent was moved, and "delete data, keep torrent" keeps your file names.
+- **Moving and renaming:** Disk no longer lists renamed, moved or unfinished files as left over, and renaming no longer replaces another file that is already there.
+- **Restoring a backup:** the network binding and the kill switch are set before anything else starts. Queue, ratio and seeding limits, category and tag limits and waiting magnets with their trackers come back too, and the result names every torrent and RSS item that did not.
+- **Limits and schedules:** a torrent you paused stays paused after a full disk, and slow mode you turned on stays on. A disk that frees up or a new month's transfer cap no longer starts torrents in hours the schedule keeps off. A torrent added in an off hour waits for the next allowed one.
+- **VPN and network binding:** downloads from web seeds go through the network interface you chose. Before, they could show your real address to the web seed's server. Finding peers on your local network and opening the router's port follow a change of interface at once.
+- **Downloading and seeding:** a torrent keeps uploading while it downloads fast; if somebody asks for a lot from the same disk, your own download can take longer. A connection that pauses for a moment no longer stays slow afterwards.
+- **Choosing files:** unticking a file no longer stops the torrent with an error, and a file you tick again starts right away instead of last.
+- **Checks and magnets:** a re-check during a download no longer bans a peer that sent good data, and one bad peer can no longer hold up a magnet link for good.
+- **Disk errors on Linux:** data lost in a failed write is found and downloaded again. Before, the torrent could show it as complete.
+- **Adding torrents:** a link that cannot be fetched is no longer shown as added: you see why. The Add button stays put while a link is checked, and tooltips no longer cover the error under a field.
+- **RSS rules:** a download that failed is tried again for about a day, also after a restart, and an article is only marked read once its torrent is there.
+- **RSS on your own network:** feeds on this computer or your local network load again.
+- **Workflows:** a slow or dead web address no longer holds up the others, or adding and finishing torrents. Categories and tags a workflow sets apply their limits, folders and finish actions. The guarded delete follows your tracker rules exactly, `.example.org` included. A low disk is noticed at once.
+- **Plugins:** at most four run at a time, so adding many torrents no longer starts hundreds of programs.
+- **A faster list:** it loads sooner and uses far less data, and a slow tracker, RSS feed or news server no longer freezes it.
+- **Remote access tunnel:** it opens the full web app, keeps you signed in, updates live and says honestly whether it is connected. An app you share through it now needs a sign-in or an access token.
+- **Moving in from another client:** import reads the database current qBittorrent versions use, puts unfinished torrents in the right final folder, and keeps sequential, first-and-last-piece and super seeding settings.
+- **Cross-seed:** a match that failed for a passing reason is tried again.
+- **Desktop app:** "When downloads finish", keep-awake and notifications work with the window closed to the tray. Start All and Stop All in the tray reach every torrent. A failed update opens the app again and says why, quitting with an update waiting no longer reopens it on Windows, and clicking an update notice always opens Updates.
+- **Server updates:** a new version is tried before it replaces the running one. If it does not start, the previous version comes back by itself with its database. An automatic update stops when its backup fails.
+- **Linux server package:** it runs on Ubuntu 22.04, Debian 12, Fedora 36 and anything newer, and `check-system.sh` says whether yours will do. The log says where to find the one-time first password.
+- **Linux desktop app:** the `.deb` and `.rpm` now start on Ubuntu 22.04 too. They run on Debian 12, Fedora, openSUSE Leap 15.6, AlmaLinux 10 and anything newer.
+- **Usenet repair and unpacking:** a repair no longer writes over a file that is fine, two files of one name are both kept, damaged 7z archives no longer pass as whole, and cancelling a job stops its unpacking. When a news server refuses your login, the test shows what the server said.
+- **Usenet samples:** "Ignore samples" shows as on until you change it, and now it is on. Before, samples were kept until you saved the page once.
+- **Beta channel:** a stable release that is newer reaches beta users too.
+- **Sonarr, Radarr and SABnzbd clients:** a SABnzbd key can no longer move jobs or torrents to another category, and deleting all, all failed or all completed jobs works. Torrents these programs add keep their category and tags, and send the usual notices.
+- **API and command line:** a misspelled setting is refused instead of clearing the saved one, `+` works in category and tag names, and `categories set` takes the Usenet options.
+- **Keyboard and reading:** arrow keys select in the list, clicking a label goes to its field, and amber text is easier to read.
+- **Fixes:** hiding the menu bar no longer hides the status bar too.
+
 ## [2.1.1] - 2026-12-22
 
 - **Usage counts, at most weekly:** if you said yes to sharing them, they now go out at most once a week — with an update check, or on the same schedule if update checks are off. The report also says the system's version, the processor type, whether a licence is set, whether the copy is new and which settings you changed (never their values). It is still off until you say yes.

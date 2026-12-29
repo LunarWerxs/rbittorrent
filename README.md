@@ -14,6 +14,7 @@ A BitTorrent client for Windows, macOS and Linux, with Usenet built in. Run it o
 - **Holds big libraries.** 10,000 torrents and more, and the list still opens in milliseconds.
 - **Works with Sonarr and Radarr.** It speaks the qBittorrent Web API and the SABnzbd API, so they connect the way they already do.
 - **Usenet in the same list.** Add an `.nzb` beside your torrents.
+- **Uploads your own releases.** To torrent trackers and Usenet indexers, with the info file and torrent made for you.
 - **Desktop or server.** A native app, or `rbittorrentd` on a server with the same web interface.
 - **Scripts and AI tools.** A command line and an MCP server are included.
 - **Private.** Usage counts are off unless you turn them on.
@@ -34,7 +35,7 @@ Download the latest installer or server package from the **[Releases page](https
 To verify a Windows installer checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\rbittorrent_2.1.1_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\rbittorrent_2.2.0_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Screenshots

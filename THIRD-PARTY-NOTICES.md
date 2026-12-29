@@ -10,7 +10,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 
 <!-- rust:begin -->
 
-## Rust crates (626)
+## Rust crates (627)
 
 | Licence | Components |
 |---|---:|
@@ -23,7 +23,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 | `Apache-2.0 AND ISC` | 1 |
 | `Apache-2.0 AND MIT` | 1 |
 | `Apache-2.0 OR ISC OR MIT` | 3 |
-| `Apache-2.0 OR MIT` | 62 |
+| `Apache-2.0 OR MIT` | 63 |
 | `Apache-2.0 WITH LLVM-exception` | 1 |
 | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | 14 |
 | `Apache-2.0/MIT` | 3 |
@@ -867,7 +867,13 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/image-rs/fdeflate>
 - Licence text: [LICENSE-APACHE](#text-59899c6091b5), [LICENSE-MIT](#text-77949ead506e)
 
-### field-offset 0.3.6
+### fearless_simd 1.4.0
+
+- Licence: `Apache-2.0 OR MIT`
+- Repository: <https://github.com/linebender/fearless_simd>
+- Licence text: [LICENSE-APACHE](#text-59899c6091b5), [LICENSE-MIT](#text-0e297345cbd9)
+
+### field-offset 0.3.8
 
 - Licence: `MIT OR Apache-2.0`
 - Repository: <https://github.com/Diggsey/rust-field-offset>
@@ -3705,13 +3711,13 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/unicode-org/icu4x>
 - Licence text: [LICENSE](#text-cde87abe221f)
 
-### zbus 5.19.0
+### zbus 5.19.1
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zbus_macros 5.19.0
+### zbus_macros 5.19.1
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3807,19 +3813,19 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/dtolnay/zmij>
 - Licence text: [LICENSE-MIT](#text-30fefc3a7d6a)
 
-### zvariant 5.14.0
+### zvariant 5.15.1
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zvariant_derive 5.14.0
+### zvariant_derive 5.15.1
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zvariant_utils 4.0.0
+### zvariant_utils 4.2.0
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -11932,6 +11938,37 @@ SOFTWARE.
 
 ````text
 MIT License
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+````
+
+<a id="text-0e297345cbd9"></a>
+### text-0e297345cbd9
+
+````text
+Copyright (c) 2018 Raph Levien
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
