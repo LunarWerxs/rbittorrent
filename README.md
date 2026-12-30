@@ -35,7 +35,7 @@ Download the latest installer or server package from the **[Releases page](https
 To verify a Windows installer checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\rbittorrent_2.2.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\rbittorrent_2.3.0_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Screenshots

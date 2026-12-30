@@ -3711,13 +3711,13 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/unicode-org/icu4x>
 - Licence text: [LICENSE](#text-cde87abe221f)
 
-### zbus 5.19.1
+### zbus 5.19.2
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zbus_macros 5.19.1
+### zbus_macros 5.19.2
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3813,7 +3813,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/dtolnay/zmij>
 - Licence text: [LICENSE-MIT](#text-30fefc3a7d6a)
 
-### zvariant 5.15.1
+### zvariant 5.15.2
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3825,7 +3825,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zvariant_utils 4.2.0
+### zvariant_utils 4.2.1
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>

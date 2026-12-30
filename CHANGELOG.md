@@ -4,6 +4,15 @@ What changed for people who use rbittorrent, release by release. How it was buil
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-29
+
+- **Updates page:** the button that installs a new version is at the top, and what is new is a short list you can read, with the rest under "More".
+- **A tidier Options window:** each debrid service is one line with an edit button. The Sonarr and Radarr apps share one list. Forms for adding something, setup guides and long log entries stay folded until you want them.
+- **Debrid services of your own:** Options > Debrid has "Add your own service". A name and an address are enough when it works like a known one; any other is a small file its users can share.
+- **Real-Debrid, TorBox and AllDebrid** are asked the way they work today. Every file gets its link, not only the first, and the page says when a service is still fetching a torrent.
+- **Uploads to Usenet survive a short hiccup of the news server.** One unlucky article could use up all its tries within two seconds and end the upload.
+- **Changes elsewhere reach you without a new version:** debrid services, notification services, announce channels, tracker names, Usenet indexers, the addresses of the built-in search sites, which Usenet servers share a network, and the words sites answer with now come the way upload sites do, signed, with the look for updates. Your own files in `presets` still win.
+
 ## [2.2.0] - 2026-12-29
 
 - **Uploading:** send your own releases to torrent and Usenet indexers from Options > Uploading. Start a site from a preset, let the info file (NFO), media details and torrent be made for you, and do a dry run first. A Usenet upload is posted to your own news servers, with repair files, and you keep the NZB. A workflow can upload by itself, and never sends the same release to a site twice.
