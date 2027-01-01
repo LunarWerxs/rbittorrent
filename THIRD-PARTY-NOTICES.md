@@ -10,7 +10,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 
 <!-- rust:begin -->
 
-## Rust crates (627)
+## Rust crates (628)
 
 | Licence | Components |
 |---|---:|
@@ -36,7 +36,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 | `CDLA-Permissive-2.0` | 2 |
 | `ISC` | 3 |
 | `MIT` | 125 |
-| `MIT OR Apache-2.0` | 301 |
+| `MIT OR Apache-2.0` | 302 |
 | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | 2 |
 | `MIT OR Apache-2.0 OR Zlib` | 3 |
 | `MIT OR Zlib OR Apache-2.0` | 2 |
@@ -399,6 +399,12 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Licence text: [LICENSE-APACHE](#text-59013a5c8d3a), [LICENSE-MIT](#text-1038b7737a0a)
 
 ### chrono 0.4.45
+
+- Licence: `MIT OR Apache-2.0`
+- Repository: <https://github.com/chronotope/chrono>
+- Licence text: [LICENSE.txt](#text-ce4a94c006fa)
+
+### chrono 0.4.46
 
 - Licence: `MIT OR Apache-2.0`
 - Repository: <https://github.com/chronotope/chrono>
@@ -2732,7 +2738,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/mullvad/system-configuration-rs>
 - Licence text: [LICENSE-APACHE](#text-769f80b5bcb4), [LICENSE-MIT](#text-eefdbe714980)
 
-### tao 0.37.1
+### tao 0.37.3
 
 - Licence: `Apache-2.0`
 - Repository: <https://github.com/tauri-apps/tao>
@@ -3711,19 +3717,19 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/unicode-org/icu4x>
 - Licence text: [LICENSE](#text-cde87abe221f)
 
-### zbus 5.19.2
+### zbus 5.19.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zbus_macros 5.19.2
+### zbus_macros 5.19.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zbus_names 4.3.4
+### zbus_names 4.3.5
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3813,7 +3819,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/dtolnay/zmij>
 - Licence text: [LICENSE-MIT](#text-30fefc3a7d6a)
 
-### zvariant 5.15.2
+### zvariant 5.15.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3825,7 +3831,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/z-galaxy/zbus/>
 - Licence text: [LICENSE](#text-a0e7d0739e03)
 
-### zvariant_utils 4.2.1
+### zvariant_utils 4.2.2
 
 - Licence: `MIT`
 - Repository: <https://github.com/z-galaxy/zbus/>
@@ -3891,25 +3897,25 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/babel/babel.git>
 - Licence text: [LICENSE](#text-8f08c824b2bb)
 
-### @intlify/core-base 11.4.16
+### @intlify/core-base 11.7.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/intlify/vue-i18n.git>
 - Licence text: [LICENSE](#text-885c72fb035d)
 
-### @intlify/devtools-types 11.4.16
+### @intlify/devtools-types 11.7.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/intlify/vue-i18n.git>
 - Licence text: [LICENSE](#text-3c5ff773b3b0)
 
-### @intlify/message-compiler 11.4.16
+### @intlify/message-compiler 11.7.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/intlify/vue-i18n.git>
 - Licence text: [LICENSE](#text-885c72fb035d)
 
-### @intlify/shared 11.4.16
+### @intlify/shared 11.7.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/intlify/vue-i18n.git>
@@ -4222,7 +4228,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <unjs/pkg-types>
 - Licence text: [LICENSE](#text-76c38fe92a3d)
 
-### postcss 8.5.31
+### postcss 8.5.35
 
 - Licence: `MIT`
 - Repository: <postcss/postcss>
@@ -4246,7 +4252,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <unjs/scule>
 - Licence text: [LICENSE](#text-f7673e959327)
 
-### source-map-js 1.2.2
+### source-map-js 1.3.0
 
 - Licence: `BSD-3-Clause`
 - Repository: <7rulnik/source-map-js>
@@ -4282,7 +4288,7 @@ by hand. The dependency gate runs `--check` and fails when this file and the loc
 - Repository: <https://github.com/vuejs/core.git>
 - Licence text: [LICENSE](#text-10aeeaa8da38)
 
-### vue-i18n 11.4.16
+### vue-i18n 11.7.3
 
 - Licence: `MIT`
 - Repository: <https://github.com/intlify/vue-i18n.git>

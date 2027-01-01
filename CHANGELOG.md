@@ -4,6 +4,30 @@ What changed for people who use rbittorrent, release by release. How it was buil
 
 ## [Unreleased]
 
+## [2.4.2] - 2027-01-01
+
+- **Buying and licence keys work again.**
+- **Safer parts:** several parts rbittorrent is built from had known security holes and are updated.
+- **On a Mac,** 2.4.1 stays the newest version for now. This one is for Windows and Linux.
+
+## [2.4.1] - 2026-12-30
+
+- **Faster, leaner BitTorrent and Usenet engines:** updated the pinned `rlibtorrent` and `rlibusenet` engines with the Passes 1–2 performance, memory, and reliability improvements.
+- **Bounded preset scanning:** `rbittorrentd` now uses a bounded max-heap when scanning `own_files` presets instead of collecting and sorting the full list.
+
+## [2.4.0] - 2026-12-30
+
+- **Minimum seed time:** say how long a torrent has to seed when you add it, or later from its right-click menu. A tag, a category or a tracker rule can say it for all of theirs. Until the time is up no limit stops it and nothing deletes it: not a rule, not Sonarr or Radarr, not an AI assistant. You can still delete it yourself after a warning.
+- **Link files to another folder:** right-click a finished torrent to have its files in a second folder too, without a copy, while it goes on seeding. Deleting the torrent later leaves them there.
+- **Keep downloading with the app closed:** with "Keep running after I quit" on, Quit takes the window and the tray icon away and your downloads go on with nothing on screen. Opening rbittorrent brings it back; "Quit completely" stops it. Options > Behavior.
+- **Like a service on Windows:** "Also run when nobody is signed in" has Windows start rbittorrent with the computer and keep it going after you sign out, under your own account and with no more rights than the app itself has. Windows asks once, and allows it only to an administrator's account. Opening rbittorrent takes over from it.
+- **Updates in the background:** a copy with nothing on screen installs a new version by itself and goes on where it was.
+- **Command+Q on a Mac** now saves everything first, as Quit in the menu bar does.
+- **Start when I sign in, as an AppImage:** it now starts the AppImage itself. Before, it named a folder that was gone after the first run.
+- **More cross-seeds:** "Check now" can also seed a release whose files you have under other names, by giving them the second names as hard links, without a copy, and can look for each episode of a season you have. Both are ticked in its menu. Removing such a cross-seed takes the second names away again.
+- **Content and Trackers tabs:** column names are shown in full in every language, instead of "Next announc".
+- **More can change without a new version:** the speed test's server, how each built-in search site's results are read, where the peer-country list comes from, and how a CAPTCHA or a kind of film is recognised. They take effect as they arrive, without a restart. Something that shut down can be taken off the lists, and one bad entry no longer sets a whole list aside. A tracker definition of your own can now take the place of a built-in one.
+
 ## [2.3.0] - 2026-12-29
 
 - **Updates page:** the button that installs a new version is at the top, and what is new is a short list you can read, with the rest under "More".

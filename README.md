@@ -29,13 +29,13 @@ A BitTorrent client for Windows, macOS and Linux, with Usenet built in. Run it o
 Download the latest installer or server package from the **[Releases page](https://github.com/LunarWerxs/rbittorrent/releases/latest)**.
 
 - **Windows x64:** Every official executable and installer is Authenticode-signed by **LUNARWERX LLC**.
-- **macOS:** The app is signed by **LUNARWERX LLC** and notarized by Apple.
+- **macOS:** The app is signed by **LUNARWERX LLC** and notarized by Apple. The newest one for a Mac is [2.4.1](https://github.com/LunarWerxs/rbittorrent/releases/tag/v2.4.1).
 - **Linux x64:** Verify checksums against `SHA256SUMS` on the release page; updater payloads are signed with minisign key ID `96BFF1F79F525D77`.
 
 To verify a Windows installer checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\rbittorrent_2.3.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\rbittorrent_2.4.2_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Screenshots
